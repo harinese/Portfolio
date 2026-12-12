@@ -1107,6 +1107,21 @@
             });
         });
 
+
+
+
+        const emailLink = document.getElementById("email-link");
+
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(
+        navigator.userAgent
+    );
+
+    if (!isMobile) {
+        emailLink.href = "https://mail.google.com/mail/?view=cm&fs=1&to=hello@hari.codes";
+        emailLink.target = "_blank";
+        emailLink.rel = "noopener noreferrer";
+    }
+
     </script>
     <!--script src="script.js"></script>--
 </body>
